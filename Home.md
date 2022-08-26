@@ -4,12 +4,12 @@ Computer algorithms are difficult to comprehend and visualise because of the dyn
 Run
 The application can be run using the command
 
-java -jar target/AlgorithmsVisualizer-1.0-SNAPSHOT-spring-boot.jar
+`java -jar target/AlgorithmsVisualizer-1.0-SNAPSHOT-spring-boot.jar`
 
 Build
 The application can be built using the command
 
-mvn clean install
+`mvn clean install`
 
 Architecture
 The system observes a monolithic architecture, also known as single-tiered architecture, which is the traditional model for designing a software program. This architecture combines the different components of the application onto a single platform. The Architecture Diagram, displayed in the figure, defines an abstract design for the system, indicating its constraints, relationships, and the boundaries shared by the various components. It provides a holistic view of the physical deployment of the system and its components.
